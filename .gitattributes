@@ -1,0 +1,21 @@
+# Keep line endings the same for everyone, on Windows, Mac and Linux.
+# Text files are stored and checked out with LF endings.
+* text=auto eol=lf
+
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Binary files are never converted.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+*.zip binary

@@ -48,3 +48,7 @@ The Southside Youth Arts Collective is fictional. It's the organization from the
 
 - Budget, staff and people served
 - Steps 2, 3, 4 and 7 of the full path: links, writing samples, the records check, and a first checked task
+
+## What happened next
+
+[One grant, start to finish](../../../../06-skills/examples/southside-youth-arts-first-grant.md) follows the collective through its first grant application with seven skills, and shows how the gaps left open here turned up later.

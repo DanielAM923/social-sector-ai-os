@@ -104,11 +104,17 @@ Recommend three to five skills based on the answers. Don't show the whole catalo
 
 | If their answers point to | Recommend |
 |---|---|
-| Raising money (question 3, or a gap in Step 4) | funder-watch routine, rfp-fit-check, grant-report |
-| Board and governance | board-update |
-| Donors and communications | donor-thank-you, impact-story |
+| Raising money from foundations (question 3, or a gap in Step 4) | funder-watch routine, rfp-fit-check, grant-proposal, grant-report |
+| Raising money from individuals | case-for-support, donor-thank-you, fundraising-appeal, follow-up-note |
+| Board and governance | board-update, strategy-memo |
+| A big decision or new strategy | devils-advocate, board-of-advisors |
+| Relationships with funders and partners | meeting-prep, follow-up-note, warm-intro |
+| Showing results or evidence | logic-model, numbers-to-narrative, listening-summary |
+| Donors and communications | impact-story, social-posts |
 | Staff time and operations | meeting-to-actions, staff-ai-policy |
-| A saved voice file | voice-and-facts-check, for everyone |
+| Volunteers or a growing team | volunteer-onboarding, job-posting |
+| A leader who sends a lot in their own name | my-voice-builder |
+| A saved voice file | voice-and-facts-check and anti-ai-writing, for everyone |
 
 Explain each pick in one line, and record the picks in `index.md`.
 

@@ -14,7 +14,7 @@ Take the grant report you sent last year. Give the skill the same notes you had 
 |---|---|
 | [test-builder](test-builder/) | A skill that sets up and runs a test on past cases |
 | [test-card.md](test-builder/test-card.md) | The record of what you tested and what you found |
-| [rubrics](rubrics/) | What "good" means for a grant report section and a donor letter |
+| [rubrics](rubrics/) | What "good" means for a grant report section, a grant proposal section, a board update, an impact story, a donor letter and a fundraising appeal |
 
 ## How to use it
 

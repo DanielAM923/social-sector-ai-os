@@ -15,7 +15,8 @@ AI writing sounds like AI unless it has your own writing to learn from. A list o
 
 | Item | What it is |
 |---|---|
-| [voice-file-builder](voice-file-builder/) | A skill that builds your voice file from your own writing |
+| [voice-file-builder](voice-file-builder/) | A skill that builds your organization's voice file from its own writing |
+| [my-voice-builder](my-voice-builder/) | A skill that builds a personal voice file for one person, and keeps learning from their edits |
 | [brand-basics-builder](brand-basics-builder/) | A skill that records your colors, fonts, logo rules and chart style |
 | [anti-ai-writing](anti-ai-writing/) | A skill that flags and rewrites the tells of AI-written text |
 
@@ -23,7 +24,16 @@ AI writing sounds like AI unless it has your own writing to learn from. A list o
 
 1. Gather two or three pieces of writing you're proud of, and one that sounded wrong. Remove names.
 2. Run **voice-file-builder**. It proposes rules from your samples and asks whether each one holds.
-3. Run **anti-ai-writing** on anything public before it goes out.
+3. If one person sends a lot in their own name, such as the executive director, run **my-voice-builder** with five to ten emails they've sent. Drafts in their name will then sound like them.
+4. Run **anti-ai-writing** on anything public before it goes out.
+
+## Two voices, and which one wins
+
+The organization's voice file says how the organization sounds in a newsletter or a grant report. A personal voice file says how one person sounds in an email they sign. When a skill drafts in someone's name, it reads both, and the personal file wins where they differ.
+
+Both win over anti-ai-writing. If a person always opens with a question or uses a phrase on the anti-AI list, their confirmed rule stands.
+
+The most useful thing a person can give my-voice-builder is a draft they edited, next to what they actually sent. What they cut and what they add says more about their voice than any description.
 
 ## No samples, no voice file
 
